@@ -9,3 +9,4 @@ package-lock.json
 deploy/
 history
 Gemfile.lock
+config.bat
